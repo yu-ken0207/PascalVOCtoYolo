@@ -1,8 +1,8 @@
-# Pascal VOC 轉 YOLO
+# voc2yolo
 
 [English](README.md) | **繁體中文**
 
-[![Tests](https://github.com/yu-ken0207/PascalVOCtoYolo/actions/workflows/test.yml/badge.svg)](https://github.com/yu-ken0207/PascalVOCtoYolo/actions/workflows/test.yml)
+[![Tests](https://github.com/yu-ken0207/voc2yolo/actions/workflows/test.yml/badge.svg)](https://github.com/yu-ken0207/voc2yolo/actions/workflows/test.yml)
 
 一個指令就把一個資料夾的 Pascal VOC XML 標註整理成 YOLO 可以直接訓練的資料集：每張圖一個標籤檔、切好訓練和驗證集、產生 `data.yaml`。只用到 Python 標準函式庫。
 

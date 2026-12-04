@@ -1,8 +1,8 @@
-# Pascal VOC to YOLO
+# voc2yolo
 
 **English** | [繁體中文](README.zh-TW.md)
 
-[![Tests](https://github.com/yu-ken0207/PascalVOCtoYolo/actions/workflows/test.yml/badge.svg)](https://github.com/yu-ken0207/PascalVOCtoYolo/actions/workflows/test.yml)
+[![Tests](https://github.com/yu-ken0207/voc2yolo/actions/workflows/test.yml/badge.svg)](https://github.com/yu-ken0207/voc2yolo/actions/workflows/test.yml)
 
 Turns a folder of Pascal VOC XML annotations into a dataset YOLO can train on, in one command: a label file per image, a train/val split, and `data.yaml`. Only the Python standard library is used.
 
