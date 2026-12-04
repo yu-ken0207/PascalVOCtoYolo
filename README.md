@@ -6,6 +6,10 @@
 
 Turns a folder of Pascal VOC XML annotations into a dataset YOLO can train on, in one command: a label file per image, a train/val split, and `data.yaml`. Only the Python standard library is used.
 
+![A photo with a cat box and a dog box, the Pascal VOC values, and the YOLO lines voc2yolo.py wrote for them](docs/example.jpg)
+
+<sub>The boxes on the photo are drawn back from the YOLO lines. Photo: [blende12](https://commons.wikimedia.org/wiki/File:Animals-gfce1d0472_1280.jpg), CC0.</sub>
+
 ## Usage
 
 Images and XML files in one folder (as in the Kaggle dataset below):

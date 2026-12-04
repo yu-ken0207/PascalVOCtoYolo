@@ -6,6 +6,10 @@
 
 一個指令就把一個資料夾的 Pascal VOC XML 標註整理成 YOLO 可以直接訓練的資料集：每張圖一個標籤檔、切好訓練和驗證集、產生 `data.yaml`。只用到 Python 標準函式庫。
 
+![一張有貓和狗的照片、它的 Pascal VOC 標註數值，以及 voc2yolo.py 轉出來的 YOLO 標籤](docs/example.jpg)
+
+<sub>照片上的框是用轉出來的 YOLO 數字畫回去的。照片：[blende12](https://commons.wikimedia.org/wiki/File:Animals-gfce1d0472_1280.jpg)，CC0。</sub>
+
 ## 使用
 
 圖片和 XML 放在同一個資料夾（像下面的 Kaggle 資料集）：
